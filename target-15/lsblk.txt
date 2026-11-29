@@ -1,0 +1,26 @@
+NAME          SIZE FSTYPE MOUNTPOINTS
+loop0    557187072        
+loop1    262991872        
+loop2     70078464        
+loop3    635518976        
+loop4         4096        
+loop5     77504512        
+loop6       589824        
+loop7     11354112        
+loop8     77545472        
+loop9    414167040        
+loop10   541073408        
+loop11    11673600        
+loop12    19386368        
+loop13    96141312        
+loop14    53399552        
+loop15   257036288        
+loop16    16273408        
+loop17    51687424        
+sda    26843545600        
+|-sda1     1048576        
+`-sda2 26840399872        /mnt
+                          /etc/hosts
+                          /etc/hostname
+                          /etc/resolv.conf
+sr0     1073741312        
